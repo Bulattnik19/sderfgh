@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — ТехноСервис</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-card">
+        <a class="brand auth-brand" href="auth.html">
+            <span class="brand-mark">TS</span>
+            <span>ТехноСервис</span>
+        </a>
+
+        <p class="eyebrow">ПАНЕЛЬ УПРАВЛЕНИЯ</p>
+        <h1>Вход в аккаунт</h1>
+        <p class="muted">Введите данные администратора.</p>
+
+        <form id="loginForm" class="auth-form">
+            <label for="login">Логин</label>
+            <input
+                id="login"
+                name="login"
+                type="text"
+                autocomplete="username"
+                required
+                placeholder="Введите логин"
+            >
+
+            <label for="password">Пароль</label>
+            <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+                placeholder="Введите пароль"
+            >
+
+            <p id="loginError" class="auth-error" role="alert" hidden></p>
+
+            <button class="btn auth-submit" type="submit">Войти</button>
+        </form>
+
+        <p class="demo-note">
+            Демо-доступ: логин <code>admin</code>, пароль <code>admin123</code>.
+        </p>
+    </main>
+</body>
+</html>
